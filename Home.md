@@ -9,3 +9,9 @@ public static BlockPos **getRequestedBlockAroundEntitySpawn**<br />(Block reques
 * Double radiusmodifier: The final radius size is determined by radius*radiusmodifier.
 * World world: The world in which the check happens.
 * Entity entity: The entity around which the block check occurs.
+
+<br /><br />
+public static BlockPos **updatePlacedBlock**<br />(Block requestedblock, BlockPos bpos, World world) {<br />
+* Block requestedblock: The block you want the library to find. For example Blocks.CAMPFIRE.
+* BlockPos bpos: The position of the block, for example from BlockEvent.EntityPlaceEvent.
+* World world: The world in which the check happens.
